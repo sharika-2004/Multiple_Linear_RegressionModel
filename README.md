@@ -1,12 +1,12 @@
 # Medical Insurance Cost Prediction using Multiple Linear Regression
 
-## 📌 Objective
+##  Objective
 
 The objective of this project is to develop a **Multiple Linear Regression** model to predict medical insurance charges based on customer demographic and health-related information. The model analyzes various factors affecting insurance costs and estimates the medical charges for new customers.
 
 ---
 
-## 📂 Dataset
+##  Dataset
 
 **Dataset:** Medical Cost Personal Insurance Dataset
 
@@ -17,7 +17,7 @@ https://www.kaggle.com/datasets/mirichoi0218/insurance
 
 ---
 
-## 🛠 Technologies & Libraries Used
+##  Technologies & Libraries Used
 
 - Python
 - Pandas
@@ -27,7 +27,7 @@ https://www.kaggle.com/datasets/mirichoi0218/insurance
 
 ---
 
-## 📊 Features Used
+##  Features Used
 
 The following features were used to train the Multiple Linear Regression model:
 
@@ -44,7 +44,7 @@ The following features were used to train the Multiple Linear Regression model:
 
 ---
 
-## 🔄 Methodology
+##  Methodology
 
 1. Loaded the dataset using Pandas.
 2. Explored and understood the dataset.
@@ -59,7 +59,7 @@ The following features were used to train the Multiple Linear Regression model:
 
 ---
 
-## 📈 Model Evaluation
+##  Model Evaluation
 
 | Metric | Value |
 |---------|-------|
@@ -70,13 +70,13 @@ The following features were used to train the Multiple Linear Regression model:
 
 ---
 
-## 📉 Visualization
+##  Visualization
 
 The project includes an **Actual vs Predicted Charges** scatter plot to compare the model predictions with the actual insurance charges.
 
 ---
 
-## 🔍 Observations
+##  Observations
 
 - The Multiple Linear Regression model achieved an **R² score of 0.7833**, indicating that approximately **78.33%** of the variation in insurance charges is explained by the selected features.
 - The Mean Absolute Error (MAE) of **4186.51** shows that the model's predictions differ from the actual insurance charges by about **4187 units** on average.
@@ -84,7 +84,7 @@ The project includes an **Actual vs Predicted Charges** scatter plot to compare 
 
 ---
 
-## ✅ Conclusion
+## Conclusion
 
 This project successfully developed a Multiple Linear Regression model for predicting medical insurance charges using customer demographic and health-related features. After preprocessing the data and encoding categorical variables, the model achieved an R² score of **0.7833**, indicating good predictive performance. The evaluation metrics demonstrate that the model can reasonably estimate insurance charges, with smoking status, BMI, and age being among the most influential factors. However, Linear Regression assumes a linear relationship between variables and may not accurately capture complex nonlinear interactions. More advanced machine learning models such as Random Forest or XGBoost could further improve prediction accuracy.
 
